@@ -1,0 +1,16 @@
+[package]
+name = "galeria"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+# Dependencia del framework estandar de Sui (testnet como referencia)
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "testnet" }
+
+[addresses]
+# Define la dirección temporal para el modulo. El "_" se reemplaza por el id del paquete publicado
+galeria = "_"
+
+[dev-dependencies]
+
+[scripts]
